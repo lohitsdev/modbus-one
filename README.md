@@ -10,6 +10,8 @@ The current pilot has no Windows publisher certificate. Review the release detai
 
 Users of 0.4.0 or earlier need to install an update-enabled build once. Save local projects before switching versions.
 
+In 0.5.0, choose **Updates > Check for updates** to find 0.5.1. From 0.5.1 onward, a new software or register library release gets its own bottom-right notification. Select **View update** for details, **Remind later** to wait an hour, or **×** to dismiss that version. Try **Updates > Preview alerts** to see both examples without downloading anything.
+
 Open **Updates** to see separate versions for the software and the register library. The app checks GitHub daily unless you turn off that option. It verifies the publisher signature on release metadata and the SHA-256 digest of each download. You choose what to install.
 
 - **Software** opens the installer after confirmation or extracts a portable copy to a new folder. Stop hardware polling first.
