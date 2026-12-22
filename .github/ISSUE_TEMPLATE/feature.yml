@@ -1,0 +1,38 @@
+name: Request a feature
+description: Suggest a change to Modbus One for Windows.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Leave out customer names, IP addresses, device credentials, project files and private logs.
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: Describe the commissioning task and where you get stuck.
+      placeholder: I need to compare the readings on two meters after a changeover.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would you like Modbus One to do?
+      placeholder: Describe the result that would save you time or help prevent a mistake.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Connection and polling
+        - Device library
+        - Live tracking
+        - Excel and reporting
+        - Other
+  - type: input
+    id: version
+    attributes:
+      label: Modbus One version
+      placeholder: "0.5.0"

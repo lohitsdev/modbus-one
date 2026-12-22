@@ -1,0 +1,46 @@
+name: Request a device library
+description: Ask for a new Modbus register map or a correction to an existing one.
+title: "[Library] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Please share only public manufacturer references. Leave out client details, site addresses, serial numbers, passwords, project files and restricted manuals.
+  - type: input
+    id: manufacturer
+    attributes:
+      label: Manufacturer
+      placeholder: STULZ
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Exact model and controller
+      description: Include the communication module or option if known.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Firmware or manual revision
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: Interface
+      options:
+        - Modbus RTU
+        - Modbus TCP
+        - Both
+        - Unknown
+  - type: input
+    id: manual
+    attributes:
+      label: Public manufacturer manual link or document number
+  - type: textarea
+    id: points
+    attributes:
+      label: Which signals or corrections do you need?
+      placeholder: List measurements, units or alarm names. For corrections include the documented function, register and manual page if known.
+    validations:
+      required: true
